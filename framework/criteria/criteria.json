@@ -1287,7 +1287,7 @@
     },
     {
       "id": "D.safety.5",
-      "title": "",
+      "title": "Addresses if any insititutional data protection policies apply to the data",
       "scoring": "Applicable only if risks have been found in D.safety.3. Scored as either 0 (not fulfilled) or 1 (fulfilled).",
       "description": "If data security risks have been found, outlines relevant data protection policies of all the institutions involved in the project, with relevant links. Briefly summarizes their content. If risks have not been taken into consideration, score this as 0.",
       "rationale": "Institutional data protection policies define what can and cannot be done, as well as which services can or must be contacted in the various institutions before starting data handling.",
